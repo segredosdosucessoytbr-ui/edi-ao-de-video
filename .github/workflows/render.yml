@@ -50,7 +50,7 @@ jobs:
         env:
           TOKEN: ${{ github.token }}
         run: |
-          test "$(ls quadros/*.png | wc -l)" = 82
+          test "$(ls quadros/*.png | wc -l)" = 87
           cd quadros
           git init -q -b quadros
           git add .

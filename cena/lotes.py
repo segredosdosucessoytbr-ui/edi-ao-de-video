@@ -10,9 +10,9 @@ import sys
 
 # (modo, largura, amostras, letra do arquivo, quadros, luz vermelha)
 GRUPOS = [
-    ("trava", 1080, 14, "l", [99, 0], 0),
-    ("conta", 1080, 14, "k", [5, 15, 25], 0),
-    ("trava", 1080, 14, "v", [0], 1),
+    ("trava", 1080, 14, "l", [99, 0, -5], 0),
+    ("conta", 1080, 14, "k", [5, 15, 25, 8, 18, 28], 0),
+    ("trava", 1080, 14, "v", [0, -5], 1),
     ("vazia", 1080, 12, "z", [99], 0),
     ("solto", 1080, 14, "s", [99], 0),
     ("folha", 1080, 16, "i", [99], 0),
